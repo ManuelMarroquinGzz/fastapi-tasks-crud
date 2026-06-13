@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <h1>Gestor de Tareas</h1>
+
+  <section>
+    <h2>Crear nueva tarea</h2>
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Título" required>
+      <input type="text" id="description" placeholder="Descripción" required>
+      <label>
+        <input type="checkbox" id="completed"> Completada
+      </label>
+      <button type="submit">Crear</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Lista de tareas</h2>
+    <div id="tasks"></div>
+  </section>
+
+  
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2>Editar tarea</h2>
+      <form id="editForm">
+        <input type="text" id="editTitle" required>
+        <input type="text" id="editDescription" required>
+        <label>
+          <input type="checkbox" id="editCompleted"> Completada
+        </label>
+        <button type="submit">Guardar cambios</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
